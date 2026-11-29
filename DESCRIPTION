@@ -13,7 +13,8 @@ Description: Provides tools for assessing data quality before
 License: MIT + file LICENSE
 Encoding: UTF-8
 Imports: 
-    ggplot2
+    ggplot2,
+    stats
 URL: https://github.com/Hibazaki/DataReady
 BugReports: https://github.com/Hibazaki/DataReady/issues
 Config/roxygen2/version: 8.1.1
