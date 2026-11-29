@@ -19,3 +19,6 @@ Imports:
 URL: https://github.com/Hibazaki/DataReady
 BugReports: https://github.com/Hibazaki/DataReady/issues
 Config/roxygen2/version: 8.1.1
+Depends: 
+    R (>= 3.5)
+LazyData: true
