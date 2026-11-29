@@ -1,0 +1,16 @@
+Package: DataReady
+Title: Data Quality Assessment and Preparation Tools
+Version: 0.1.0
+Authors@R: 
+    person("Hiba", "Zaki", 
+           email = "hibazaki@usf.edu",
+           role = c("aut", "cre"))
+Description: Provides tools for assessing data quality before
+    performing data analysis. Identifies missing values,
+    duplicate records, and outliers, summarizes dataset
+    structures, and generates data quality reports and
+    visualizations to support data preparation.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports: 
+    ggplot2
