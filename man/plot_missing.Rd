@@ -19,6 +19,4 @@ missing values in each variable of a data frame.
 \examples{
 plot_missing(airquality)
 
-#' @importFrom rlang .data
-
 }

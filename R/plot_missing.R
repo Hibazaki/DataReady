@@ -10,8 +10,7 @@
 #' @examples
 #' plot_missing(airquality)
 #'
-#'#' @importFrom rlang .data
-#'
+#' @importFrom rlang .data
 #' @export
 plot_missing <- function(data) {
 
